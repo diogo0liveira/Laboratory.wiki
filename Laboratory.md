@@ -2,7 +2,7 @@ Laboratory é conjunto de bibliotecas Kotlin que torna o desenvolvimento de apli
 
 Laboratory consiste em várias partes:
 
-* [Common](https://github.com/Kotlin/anko/wiki/Anko-Layouts): alguns métodos uteis:
+* [Common](https://github.com/diogo0liveira/Laboratory/wiki/Common): alguns métodos uteis:
 	* [Strings](https://github.com/Kotlin/anko/wiki/Anko-Commons-–-Intents);
 	* [Numbers](https://github.com/Kotlin/anko/wiki/Anko-Commons-–-Dialogs);
 
