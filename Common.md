@@ -1,3 +1,5 @@
+[![Download](https://api.bintray.com/packages/diogo0liveira/android/common/images/download.svg?version=1.0.0) ](https://bintray.com/diogo0liveira/android/common/1.0.0/link)
+
 Alguns métodos comuns para fugir de códigos clichês, tornar o desenvolvimento mais rápido e fácil.
 
 ```groovy
